@@ -15,13 +15,9 @@
 
 {{ lbt_rotr('b') }}
 {{ lbt_rotr('h') }}
-{{ lbt_rotr('w') }}
-{{ lbt_rotr('d') }}
 
 {{ lbt_rotri('b') }}
 {{ lbt_rotri('h') }}
-{{ lbt_rotri('w') }}
-{{ lbt_rotri('d') }}
 
 {{ lbt_rcr('b') }}
 {{ lbt_rcr('h') }}
