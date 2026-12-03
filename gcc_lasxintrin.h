@@ -323,7 +323,7 @@ __m256i __lasx_xvinsgr2vr_w (__m256i, int, imm0_7);
 __m256i __lasx_xvinsve0_d (__m256i, __m256i, imm0_3);
 __m256i __lasx_xvinsve0_w (__m256i, __m256i, imm0_7);
 __m256i __lasx_xvld (void *, imm_n2048_2047);
-__m256i __lasx_xvldi (imm_n1024_1023);
+__m256i __lasx_xvldi (imm_n4096_4095);
 __m256i __lasx_xvldrepl_b (void *, imm_n2048_2047);
 __m256i __lasx_xvldrepl_d (void *, imm_n256_255);
 __m256i __lasx_xvldrepl_h (void *, imm_n1024_1023);

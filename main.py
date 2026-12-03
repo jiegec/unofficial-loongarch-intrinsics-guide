@@ -2013,7 +2013,7 @@ Caution: the result is undefined when the highest 3 bits of the index byte are n
     @my_macro(env)
     def vldi():
         return instruction(
-            intrinsic=f"__m128i __lsx_vldi (imm_n1024_1023 imm)",
+            intrinsic=f"__m128i __lsx_vldi (imm_n4096_4095 imm)",
             instr=f"vldi vr, imm",
             desc=f"""
 Initialize `dst` using predefined patterns:
